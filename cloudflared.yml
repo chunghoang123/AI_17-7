@@ -1,0 +1,7 @@
+tunnel: nvai
+credentials-file: C:\Users\chung\.cloudflared\f14e5abc-9aaa-45dc-97e1-7bf7bdc3f5a5.json
+
+ingress:
+  - hostname: chung-ai.io.vn
+    service: http://localhost:9090
+  - service: http_status:404
